@@ -29,6 +29,7 @@ exports.handler = async (event) => {
   try {
     // Add debug logging
     console.log('Starting lambda execution');
+    console.log('Event:', JSON.stringify(event, null, 2));
     
     if(!TWITCH_CLIENT_SECRET) {
       console.log('Fetching SSM parameters...');
